@@ -1,24 +1,24 @@
-# Hi there 👋
+# Hi, I'm Nico Angelo
 
-I’m **Nico Angelo**, a curious learner who’s exploring the world of **web development**, **app development**, **cybersecurity**, and **cloud technologies**.  
-I enjoy building small projects, experimenting with different technologies, and picking up new skills along the way.  
+A curious learner exploring web development, app development, cybersecurity, and cloud technologies. I enjoy building small projects, experimenting with different technologies, and picking up new skills along the way.
 
 #
 
 ### </> About Me
-- 💻 Currently learning and improving my skills in **full-stack development** (with a focus on backend + frontend basics).
-- 🔨 Exploring modern stacks like **PERN** and **Django** to build scalable and dynamic applications.
-- 🔐 Interested in **cybersecurity, backend systems, and how the web really works under the hood**.  
-- 🚀 Working with tools and technologies like **Python**, **Node.js**, **Express**, **React**, **AWS**, and constantly experimenting with new tech.  
-- 🎯 My goal is to keep growing, break things (in a good way), and learn from the process.
-- 🎮 When I'm not coding, I play video games in my free time.
+- Currently learning and improving my skills in full-stack development, with a focus on backend and frontend fundamentals.
+- Getting into AI and Machine Learning, and exploring how to build intelligent applications.
+- Exploring modern stacks like PERN and Django to build scalable, dynamic applications.
+- Interested in cybersecurity, backend systems, and how the web really works under the hood.
+- Working with tools and technologies like Python, Node.js, Express, React, and AWS, and constantly experimenting with new tech.
+- My goal is to keep growing, break things **(in a good way)**, and learn from the process.
+- When I'm not coding, I play video games in my free time.
 
 #
 
 ### 💻 Tech Stack
 | Programming Languages | Frontend | Backend | Tools & Platforms |
 |---------|---------|-----------|-----------|
-|![ProgLangSkills](https://skillicons.dev/icons?i=python,javascript,typescript,cpp&perline=3)| ![Frontend Skills](https://skillicons.dev/icons?i=html,css,tailwind,sass,react,nextjs&perline=3) | ![Backend Skills](https://skillicons.dev/icons?i=nodejs,express,django,&perline=3) | ![Tools](https://skillicons.dev/icons?i=vscode,github,git,vercel,aws,figma,postman,postgresql,mysql,linux,arduino&perline=3) |
+|![ProgLangSkills](https://skillicons.dev/icons?i=python,javascript,typescript,cpp,dart&perline=3)| ![Frontend Skills](https://skillicons.dev/icons?i=html,css,tailwind,sass,react,nextjs,flutter&perline=3) | ![Backend Skills](https://skillicons.dev/icons?i=nodejs,express,django,fastapi,supabase&perline=3) | ![Tools](https://skillicons.dev/icons?i=git,vercel,aws,azure,gcp,postman,postgresql,mysql,mongodb,linux,arduino,bash&perline=3) |
 
 
 
