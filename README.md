@@ -16,9 +16,9 @@ A curious learner exploring web development, app development, cybersecurity, and
 #
 
 ### 💻 Tech Stack
-| Programming Languages | Frontend | Backend | Tools & Platforms |
-|---------|---------|-----------|-----------|
-|![ProgLangSkills](https://skillicons.dev/icons?i=python,javascript,typescript,cpp,dart&perline=3)| ![Frontend Skills](https://skillicons.dev/icons?i=html,css,tailwind,sass,react,nextjs,flutter&perline=3) | ![Backend Skills](https://skillicons.dev/icons?i=nodejs,express,django,fastapi,supabase&perline=3) | ![Tools](https://skillicons.dev/icons?i=git,vercel,aws,azure,gcp,postman,postgresql,mysql,mongodb,linux,arduino,bash&perline=3) |
+| Programming Languages | Frontend | Backend | Databases | Tools & Platforms |
+|---------|---------|-----------|-----------|-----------|
+|![ProgLangSkills](https://skillicons.dev/icons?i=python,javascript,typescript,cpp,dart&perline=3)| ![Frontend Skills](https://skillicons.dev/icons?i=html,css,tailwind,sass,react,nextjs,flutter&perline=3) | ![Backend Skills](https://skillicons.dev/icons?i=nodejs,express,django,fastapi&perline=3) | ![Databases](https://skillicons.dev/icons?i=postgresql,mysql,mongodb,&perline=3) | ![Tools](https://skillicons.dev/icons?i=git,vercel,supabase,firebase,aws,postman,linux,arduino,bash&perline=3) |
 
 
 
